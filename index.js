@@ -25,7 +25,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB Connection
-const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@sahidul-islam.zbcwnr8.mongodb.net/eventHive?retryWrites=true&w=majority&appName=Sahidul-Islam`;
+const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@sahidul-islam.zbcwnr8.mongodb.net/quickEvent?retryWrites=true&w=majority&appName=Sahidul-Islam`;
 mongoose
   .connect(uri)
   .then(() => console.log("MongoDB Connected Successfully"))
